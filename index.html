@@ -1,0 +1,2251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Возрастная анатомия и физиология: подростковый период (10–18 лет)</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --surface-elevated: rgba(255, 255, 255, 0.88);
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-soft: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --primary: #0284c7;
+      --primary-soft: rgba(2, 132, 199, 0.1);
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.07), 0 4px 10px -4px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 40px -12px rgba(15, 23, 42, 0.14), 0 8px 16px -6px rgba(15, 23, 42, 0.06);
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 20px;
+      --body-silhouette: #e2e8f0;
+      --body-stroke: #94a3b8;
+      --organ-fill: rgba(148, 163, 184, 0.22);
+      --organ-stroke: rgba(100, 116, 139, 0.45);
+      --tooltip-bg: rgba(255, 255, 255, 0.86);
+      --backdrop: rgba(15, 23, 42, 0.48);
+      --scrollbar-track: #e9eff7;
+      --scrollbar-thumb: #b6c4d6;
+      --scrollbar-thumb-hover: #94a3b8;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+      --c-1: #0d9488; --c-1-soft: rgba(13, 148, 136, 0.12);
+      --c-2: #d97706; --c-2-soft: rgba(217, 119, 6, 0.12);
+      --c-3: #6366f1; --c-3-soft: rgba(99, 102, 241, 0.12);
+      --c-4: #e11d48; --c-4-soft: rgba(225, 29, 72, 0.12);
+      --c-5: #059669; --c-5-soft: rgba(5, 150, 105, 0.12);
+      --c-6: #0284c7; --c-6-soft: rgba(2, 132, 199, 0.12);
+      --c-7: #7c3aed; --c-7-soft: rgba(124, 58, 237, 0.12);
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-2: #19233c;
+      --surface-elevated: rgba(19, 28, 49, 0.9);
+      --text: #f1f5f9;
+      --text-muted: #cbd5e1;
+      --text-soft: #94a3b8;
+      --border: #23314d;
+      --border-strong: #334669;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 12px 28px -6px rgba(0, 0, 0, 0.45), 0 4px 12px -4px rgba(0, 0, 0, 0.3);
+      --shadow-lg: 0 24px 48px -12px rgba(0, 0, 0, 0.65);
+      --body-silhouette: #1e293b;
+      --body-stroke: #475569;
+      --organ-fill: rgba(148, 163, 184, 0.14);
+      --organ-stroke: rgba(148, 163, 184, 0.36);
+      --tooltip-bg: rgba(19, 28, 49, 0.88);
+      --backdrop: rgba(2, 6, 23, 0.72);
+      --scrollbar-track: #0f172a;
+      --scrollbar-thumb: #334669;
+      --scrollbar-thumb-hover: #4b638f;
+
+      --c-1: #2dd4bf; --c-1-soft: rgba(45, 212, 191, 0.14);
+      --c-2: #fbbf24; --c-2-soft: rgba(251, 191, 36, 0.14);
+      --c-3: #818cf8; --c-3-soft: rgba(129, 140, 248, 0.14);
+      --c-4: #fb7185; --c-4-soft: rgba(251, 113, 133, 0.14);
+      --c-5: #34d399; --c-5-soft: rgba(52, 211, 153, 0.14);
+      --c-6: #38bdf8; --c-6-soft: rgba(56, 189, 248, 0.14);
+      --c-7: #a78bfa; --c-7-soft: rgba(167, 139, 250, 0.14);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+    }
+    ::-webkit-scrollbar {
+      width: 10px;
+      height: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--scrollbar-track);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--scrollbar-thumb);
+      border-radius: 999px;
+      border: 2px solid var(--scrollbar-track);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--scrollbar-thumb-hover);
+    }
+    ::-webkit-scrollbar-corner {
+      background: var(--scrollbar-track);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    button { font-family: inherit; cursor: pointer; }
+    :focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 0 clamp(14px, 3vw, 28px);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--surface-elevated);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 0 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #0284c7, #0d9488);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: clamp(1.15rem, 2.2vw, 1.4rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.22;
+      color: var(--text);
+    }
+
+    .brand-text p {
+      margin: 2px 0 0;
+      font-size: 0.8125rem;
+      color: var(--text-soft);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 500;
+      transition: border-color 0.2s, background-color 0.2s, transform 0.15s;
+    }
+    .btn-ghost:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-2);
+    }
+    .btn-ghost:active { transform: scale(0.98); }
+
+    .btn-icon {
+      width: 38px;
+      padding: 0;
+      justify-content: center;
+    }
+
+    /* Filter Bar (only visible in Detailed Info view) */
+    .controls-bar {
+      padding: 4px 0 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .chips-scroll {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+    .chips-scroll::-webkit-scrollbar { display: none; }
+
+    .chip {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.83rem;
+      font-weight: 500;
+      transition: all 0.18s ease;
+    }
+    .chip:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+    .chip.active {
+      background: var(--text);
+      color: var(--surface);
+      border-color: var(--text);
+      font-weight: 600;
+    }
+    .chip-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* Global View Switcher (Визуализация систем / Подробная информация) */
+    .view-tabs-wrap {
+      margin: 18px 0 6px;
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    .view-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      width: 100%;
+      max-width: 520px;
+      padding: 4px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      gap: 4px;
+    }
+
+    .view-tab-btn {
+      min-height: 44px;
+      padding: 8px 14px;
+      border: none;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .view-tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    body.view-map #cards-section-wrap,
+    body.view-map .controls-bar {
+      display: none;
+    }
+    body.view-cards #map-section-wrap {
+      display: none;
+    }
+
+    /* Main Layout */
+    main {
+      padding: 16px 0 48px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(1.25rem, 2.5vw, 1.55rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .section-subtitle {
+      margin: 3px 0 0;
+      font-size: 0.88rem;
+      color: var(--text-soft);
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+
+    .sys-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .sys-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--card-accent);
+    }
+    .sys-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--card-accent-soft);
+      color: var(--card-accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .card-title {
+      margin: 2px 0 0;
+      font-size: 1.125rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .card-thesis {
+      margin: 0;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .card-kpis {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: auto;
+    }
+
+    .kpi-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .kpi-pill strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 6px;
+      border-top: 1px solid var(--border);
+    }
+
+    .btn-card-open {
+      width: 100%;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: var(--card-accent-soft);
+      color: var(--card-accent);
+      font-size: 0.87rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background-color 0.2s, transform 0.15s;
+    }
+    .btn-card-open:hover {
+      filter: brightness(0.95);
+    }
+
+    /* Interactive Map Section */
+    .map-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-md);
+      padding: clamp(16px, 2.5vw, 28px);
+    }
+
+    .map-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    /* Segmented Age Control */
+    .age-segmented {
+      display: inline-grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+      width: 100%;
+      max-width: 640px;
+    }
+
+    .age-btn {
+      min-height: 44px;
+      padding: 6px 10px;
+      border: none;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.81rem;
+      font-weight: 600;
+      line-height: 1.25;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .age-btn span {
+      font-size: 0.72rem;
+      font-weight: 500;
+      opacity: 0.85;
+    }
+    .age-btn.active {
+      background: var(--surface);
+      color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .map-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .atlas-stage {
+      position: relative;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 12px 14px;
+      overflow: hidden;
+    }
+
+    .atlas-svg-wrap {
+      position: relative;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .atlas-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      user-select: none;
+    }
+
+    /* Interactive Silhouette Regions (tn) */
+    .body-region {
+      fill: var(--body-silhouette);
+      stroke: var(--body-stroke);
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      cursor: pointer;
+      outline: none;
+      -webkit-tap-highlight-color: transparent;
+      transition: fill 0.2s ease, stroke 0.2s ease, opacity 0.2s ease;
+    }
+    .body-region:focus,
+    .body-region:focus-visible {
+      outline: none;
+    }
+    .body-region:hover {
+      fill: var(--region-soft, var(--primary-soft));
+      stroke: var(--region-color, var(--primary));
+    }
+    .body-region.is-active {
+      fill: var(--region-soft, var(--primary-soft));
+      stroke: var(--region-color, var(--primary));
+      stroke-width: 2;
+    }
+
+    .hotspot-group {
+      cursor: pointer;
+      outline: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .hotspot-group:focus,
+    .hotspot-group:focus-visible {
+      outline: none;
+    }
+
+    .hotspot-pulse {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .hotspot-group.is-priority .hotspot-pulse {
+      opacity: 0.55;
+      animation: pulseRing 2.2s infinite ease-out;
+    }
+    .hotspot-group.is-selected .hotspot-dot {
+      stroke-width: 3px;
+      r: 8.5;
+    }
+
+    /* Interactive Stadiometer (Height Scale) */
+    .stadiometer-bg {
+      fill: transparent;
+      transition: fill 0.2s ease;
+    }
+    .stadiometer-lines {
+      stroke: var(--body-stroke);
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      opacity: 0.78;
+      transition: stroke 0.2s ease, stroke-width 0.2s ease, opacity 0.2s ease;
+    }
+    .stadiometer-group:hover .stadiometer-bg,
+    .stadiometer-group.is-selected .stadiometer-bg {
+      fill: var(--node-soft, var(--c-1-soft));
+    }
+    .stadiometer-group:hover .stadiometer-lines,
+    .stadiometer-group.is-selected .stadiometer-lines {
+      stroke: var(--node-color);
+      stroke-width: 2.2;
+      opacity: 1;
+    }
+    .stadiometer-group.is-priority .stadiometer-lines {
+      stroke: var(--node-color);
+      opacity: 0.95;
+    }
+    .stadiometer-pulse {
+      fill: none;
+      stroke: var(--node-color);
+      stroke-width: 2;
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .stadiometer-group.is-priority .stadiometer-pulse {
+      animation: scalePulse 2.2s infinite ease-out;
+    }
+
+    @keyframes scalePulse {
+      0% { transform: scaleY(0.99); opacity: 0.65; }
+      75% { transform: scaleY(1.03); opacity: 0; }
+      100% { transform: scaleY(1.03); opacity: 0; }
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.9); opacity: 0.75; }
+      75% { transform: scale(2.1); opacity: 0; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+
+    /* Quick Pill Selector below SVG */
+    .quick-pills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .quick-pill {
+      min-height: 44px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.79rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: left;
+      transition: all 0.18s ease;
+    }
+    .quick-pill:hover { border-color: var(--border-strong); color: var(--text); }
+    .quick-pill.active {
+      border-color: var(--pill-color);
+      background: var(--pill-soft);
+      color: var(--text);
+    }
+    .quick-pill-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--pill-color);
+      flex-shrink: 0;
+    }
+
+    /* Frosted Glass Tooltip */
+    .map-tooltip {
+      position: absolute;
+      z-index: 20;
+      width: 248px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      background: var(--tooltip-bg);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-lg);
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.16s ease, transform 0.16s ease;
+    }
+    .map-tooltip.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .tt-head {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .tt-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .tt-norm {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .tt-status {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+    .tt-hint {
+      font-size: 0.7rem;
+      color: var(--text-soft);
+      font-weight: 500;
+    }
+
+    /* Inspector Panel */
+    .inspector-card {
+      position: relative;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .inspector-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--ins-color, var(--primary));
+    }
+
+    .ins-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ins-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ins-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--ins-soft);
+      color: var(--ins-color);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .ins-title {
+      margin: 0;
+      font-size: 1.18rem;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .ins-status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 600;
+      background: var(--ins-soft);
+      color: var(--ins-color);
+    }
+
+    .ins-kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      gap: 8px;
+    }
+
+    .ins-kpi-tile {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 11px;
+    }
+    .ins-kpi-val {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    .ins-kpi-lbl {
+      margin-top: 3px;
+      font-size: 0.73rem;
+      color: var(--text-soft);
+      line-height: 1.25;
+    }
+
+    .ins-age-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--ins-color);
+      border-radius: 12px;
+      padding: 13px 14px;
+    }
+    .ins-age-box h4 {
+      margin: 0 0 6px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .ins-age-box p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .ins-tip {
+      margin-top: 9px;
+      padding-top: 9px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.82rem;
+      color: var(--text);
+    }
+    .ins-tip strong { color: var(--ins-color); }
+
+    .ins-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary-accent {
+      flex: 1;
+      min-width: 170px;
+      min-height: 42px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: none;
+      background: var(--ins-color);
+      color: #ffffff;
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: filter 0.18s, transform 0.15s;
+    }
+    .btn-primary-accent:hover { filter: brightness(0.92); }
+
+    .btn-secondary {
+      min-height: 42px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+    .btn-secondary:hover { background: var(--surface-2); }
+
+    /* Modal / Bottom Sheet */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: var(--backdrop);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 680px;
+      max-height: 88vh;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transform: translateY(16px) scale(0.98);
+      transition: transform 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .modal-backdrop.open .modal-dialog {
+      transform: translateY(0) scale(1);
+    }
+
+    .sheet-handle {
+      display: none;
+      width: 40px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      margin: 10px auto 2px;
+      flex-shrink: 0;
+    }
+
+    .modal-header {
+      padding: 18px 22px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 1.25rem;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .modal-body {
+      padding: 18px 22px 22px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      scrollbar-color: var(--scrollbar-thumb) var(--surface);
+    }
+    .modal-body::-webkit-scrollbar-track {
+      background: var(--surface);
+    }
+    .modal-body::-webkit-scrollbar-thumb {
+      border-color: var(--surface);
+    }
+
+    .detail-block {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .detail-block h4 {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text);
+    }
+    .detail-block ul {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+    .detail-block p {
+      margin: 0;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+    .detail-block a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: opacity 0.15s ease;
+    }
+    .detail-block a:hover {
+      opacity: 0.8;
+    }
+    .detail-block.alert-block {
+      border-left: 4px solid var(--modal-accent, var(--primary));
+    }
+
+    .modal-footer {
+      padding: 14px 22px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1023px) {
+      .cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .map-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .site-header {
+        position: static;
+      }
+      .header-top {
+        padding: 10px 0;
+        gap: 10px;
+      }
+      .brand-logo {
+        width: 38px;
+        height: 38px;
+      }
+      .brand-text p {
+        font-size: 0.76rem;
+      }
+      .header-actions {
+        width: 100%;
+      }
+      .header-actions .btn-ghost {
+        min-height: 34px;
+        padding: 5px 10px;
+        font-size: 0.8rem;
+      }
+      .header-actions .btn-icon {
+        width: 34px;
+        padding: 0;
+        margin-left: auto;
+      }
+      .view-tabs-wrap {
+        margin: 12px 0 4px;
+      }
+      main {
+        padding: 10px 0 32px;
+      }
+      .map-section {
+        padding: 14px;
+        border-radius: 16px;
+      }
+      .map-header {
+        gap: 12px;
+        margin-bottom: 14px;
+      }
+      .map-layout {
+        gap: 14px;
+      }
+      .atlas-stage {
+        padding: 12px 10px;
+      }
+      .inspector-card {
+        padding: 16px;
+        gap: 12px;
+      }
+      .ins-actions {
+        flex-direction: column;
+      }
+      .ins-actions .btn-primary-accent,
+      .ins-actions .btn-secondary {
+        width: 100%;
+      }
+      .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .sys-card {
+        padding: 16px;
+        gap: 12px;
+      }
+      .age-segmented {
+        max-width: 100%;
+      }
+      .modal-backdrop {
+        align-items: flex-end;
+        padding: 0;
+      }
+      .modal-dialog {
+        max-width: 100%;
+        max-height: 90vh;
+        border-radius: 20px 20px 0 0;
+        transform: translateY(100%);
+      }
+      .modal-backdrop.open .modal-dialog {
+        transform: translateY(0);
+      }
+      .sheet-handle {
+        display: block;
+      }
+      .modal-header,
+      .modal-body,
+      .modal-footer {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+    }
+
+    @media (max-width: 639px) {
+      .atlas-svg {
+        max-height: 290px;
+      }
+      .quick-pills {
+        display: flex;
+        overflow-x: auto;
+        gap: 8px;
+        margin-top: 10px;
+        padding-bottom: 2px;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+      }
+      .quick-pills::-webkit-scrollbar {
+        display: none;
+      }
+      .quick-pill {
+        flex-shrink: 0;
+        white-space: nowrap;
+        min-height: 38px;
+        padding: 6px 12px;
+        font-size: 0.8rem;
+      }
+    }
+
+    @media (max-width: 519px) {
+      .age-btn {
+        font-size: 0.76rem;
+        padding: 6px 4px;
+      }
+      .age-btn span {
+        font-size: 0.68rem;
+        line-height: 1.15;
+      }
+      .view-tab-btn {
+        font-size: 0.84rem;
+        padding: 8px 8px;
+        min-height: 40px;
+      }
+    }
+
+    @media (hover: none) {
+      .map-tooltip {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="view-map">
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-logo" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="5.5" r="2.3" />
+              <path d="M5 13c1.2-2.2 2.5-3 4-3s2.8.8 4 3" />
+              <path d="M9 10v5.5" />
+              <path d="M6.8 20.5 9 15.5l2.2 5" />
+              <path d="M18 19V5" />
+              <path d="M15 8l3-3 3 3" />
+              <path d="M18 12h2.5M18 16h2" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>АФО подростка</h1>
+            <p>Интерактивная карта анатомии и физиологии в подростковый период</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" class="btn-ghost" id="btn-sources">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            Источники
+          </button>
+          <button type="button" class="btn-ghost" id="btn-authors">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            Об авторах
+          </button>
+          <button type="button" class="btn-ghost btn-icon" id="btn-theme" aria-label="Переключить тему" title="Светлая / Тёмная тема">
+            <svg id="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <svg id="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="controls-bar" id="controls-bar">
+        <div class="chips-scroll" id="filter-chips" role="tablist" aria-label="Фильтр систем"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="view-tabs-wrap">
+      <div class="view-tabs" role="tablist" aria-label="Переключение режима">
+        <button type="button" class="view-tab-btn active" id="tab-map" role="tab" aria-selected="true">Визуализация систем</button>
+        <button type="button" class="view-tab-btn" id="tab-cards" role="tab" aria-selected="false">Подробная информация</button>
+      </div>
+    </div>
+
+    <main>
+      <!-- Section 1: Interactive Map & Inspector (Default on Main Screen) -->
+      <section id="map-section-wrap" class="map-section" aria-label="Визуализация систем и изменений по возрастам">
+        <div class="map-header">
+          <div>
+            <h2 class="section-title">Карта систем и изменений по возрастам</h2>
+            <p class="section-subtitle">Выберите этап взросления и наведите на область силуэта, шкалу роста или систему для разбора возрастных особенностей</p>
+          </div>
+          <div class="age-segmented" id="age-segmented" role="tablist" aria-label="Этап подросткового возраста">
+            <button type="button" class="age-btn active" data-age="10-12" role="tab" aria-selected="true">10–12 лет<span>Старт перестройки</span></button>
+            <button type="button" class="age-btn" data-age="13-15" role="tab" aria-selected="false">13–15 лет<span>Пик роста и гормонов</span></button>
+            <button type="button" class="age-btn" data-age="16-18" role="tab" aria-selected="false">16–18 лет<span>Завершение созревания</span></button>
+          </div>
+        </div>
+
+        <div class="map-layout">
+          <div class="atlas-stage" id="atlas-stage">
+            <div class="map-tooltip" id="map-tooltip" role="tooltip" aria-hidden="true">
+              <div class="tt-head"><span class="tt-dot" id="tt-dot"></span><span id="tt-title"></span></div>
+              <div class="tt-norm" id="tt-norm"></div>
+              <div class="tt-status" id="tt-status"></div>
+              <div class="tt-hint">Нажмите для подробностей</div>
+            </div>
+
+            <div class="atlas-svg-wrap">
+              <svg class="atlas-svg" viewBox="0 0 540 430" role="img" aria-label="Интерактивная анатомическая схема подростка">
+                <!-- Adolescent Body Silhouette (tn paths) -->
+                <g id="silhouette-parts" transform="translate(170, 24)"></g>
+
+                <!-- Interactive Stadiometer & Hotspots -->
+                <g id="svg-hotspots"></g>
+              </svg>
+            </div>
+
+            <div class="quick-pills" id="quick-pills" aria-label="Быстрый выбор системы"></div>
+          </div>
+
+          <!-- Inspector Card -->
+          <aside class="inspector-card" id="inspector-card" aria-live="polite"></aside>
+        </div>
+      </section>
+
+      <!-- Section 2: Cards Dashboard (Подробная информация) -->
+      <section id="cards-section-wrap" aria-label="Подробная информация по системам">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Системы организма подростка</h2>
+            <p class="section-subtitle">Нажмите на любую карточку, чтобы открыть возрастные нормы, механизм работы и ориентиры для фельдшера</p>
+          </div>
+        </div>
+        <div class="cards-grid" id="cards-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Detail Modal / Bottom Sheet -->
+  <div class="modal-backdrop" id="detail-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="modal-header">
+        <div class="modal-title-wrap" id="modal-title-wrap"></div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть окно">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Info Modal (Sources / Authors) -->
+  <div class="modal-backdrop" id="info-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="modal-dialog">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <h3 class="card-title" id="info-modal-title" style="margin:0;font-size:1.18rem;font-weight:800;"></h3>
+        </div>
+        <button type="button" class="modal-close" id="info-modal-close" aria-label="Закрыть окно">×</button>
+      </div>
+      <div class="modal-body" id="info-modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const tn = {
+          head: "M76.6738 23.55934C75.2 12.2 82.2 2.4 95.8 2.4C109.2 2.4 115.8 12.8 113.4735 29.53125C113.0416 29.96301 113.4469 30.01047 112.7035 29.93802L111.6017 30.0993L111.3378 30.18953C110.9927 30.94707 110.6147 31.67794 110.2024 32.3757C110.4796 32.64128 111.8649 31.73016 112.6762 32.3757C113.7913 34.65427 112.2499 36.82588 111.4386 38.64014C111.0466 40.97345 109.5731 42.29316 107.9848 43.51074C106.8963 43.60804 106.078 43.44879 105.5236 43.0486C104.51 44.7209 103.8947 46.77575 102.5696 48.15237C102.333 49.24339 101.9886 50.23158 101.6225 51.19842L75.9332 45.48978C77.3297 43.03257 78.1095 39.92324 77.6643 36.55316C78.0423 35.57687 76.384 36.51557 76.4316 35.85722C75.6574 35.96649 75.7757 35.23387 75.1954 35.16135C74.7327 34.20459 74.5094 33.02418 74.214 31.91356C74.8972 28.99883 74.4639 25.03522 76.6738 23.55934Z",
+          chest: "M101.19 51.79C101.26 51.8 101.32 51.81 101.38 51.83C101.2 52.3 101.01 52.77 100.84 53.26C101.15 53.6 101.6 53.81 102.05 54.01L120.56 115.24C120.41 115.56 120.25 115.87 120.1 116.18H49.47C48.43 110.24 47.32 104.37 45.79 98.9L58.05 55.84C60.33 54.84 62.59 53.82 64.84 52.79C66.22 52 68.06 51.64 69.28 50.7C70.84 50.17 71.68 48.95 73.47 48.62C74.17 47.98 74.82 47.22 75.39 46.37Z",
+          abdomen: "M120.02 116.33C119.76 116.86 119.52 117.39 119.33 117.98C119 121.77 119.93 124.38 120.57 127.26C120.74 127.31 121.2 127.32 121.64 127.43L122.74 132.5C122.64 134.53 122.4 136.51 122.53 138.16C122.97 138.78 123.17 139.62 123.52 140.32V151.46L129.06 165.76C129.38 166.83 129.69 167.92 130.01 169.03H53.56C53.28 168.83 52.61 168.71 52.76 168.09C52.63 166.81 52.9 165.91 53.01 164.85C52.95 164.36 52.54 164.2 52.11 164.06L55.6 140.79L53.98 139.03C52.01 131.58 50.75 123.46 49.35 115.48H120.02Z",
+          limbs: "M101.91 53.94C102.5 54.21 103.14 54.44 103.55 54.88C104.69 55.2 105.58 55.76 106.51 56.27C109.24 56.4 111.58 56.84 113.66 57.43C114.41 57.65 115.27 57.7 115.87 57.9C118.65 58.79 120.75 60.43 123.27 61.38C124.29 62.66 125.64 63.64 126.97 64.63C127.75 66.3 128.85 67.65 129.93 69.03C131.33 73.14 132.87 77.09 132.65 82.72C133.64 87.27 133.48 92.91 134.86 97.1C135.51 98.58 136.49 99.75 136.83 101.51C136.93 102.91 136.59 103.91 136.09 104.76C137.43 108.22 139.85 110.65 141.76 113.57C142.58 116.06 143.48 118.45 143.73 121.46C142.89 123.76 142.73 126.7 142.26 129.35C139.79 135.22 136.7 140.52 133.63 145.82C133.42 146.71 133.3 147.69 133.38 148.84C132.17 150.33 131.94 152.75 130.92 154.41C131.02 156.05 130.82 157.42 130.67 158.81C130.38 159.7 130.08 160.58 129.43 161.14C129.56 162.04 129.46 162.74 129.11 163.2L124.59 151.3V141.32C125.06 140.6 125.29 139.62 125.49 138.63V124.71C125.91 124.01 125.68 122.73 126.48 122.39C125.73 120.15 125.13 117.78 124.01 115.89C123.02 115.29 121.94 114.76 121.05 114.04C120.96 114.3 120.87 114.56 120.76 114.8Z M46.35 100.98C46.11 100.07 45.87 99.16 45.61 98.26L45.12 97.8L44.63 98.5C43.43 99.69 42.31 100.96 40.92 101.98C39.97 104.25 37.91 105.47 36.74 107.54C34.79 108.96 33.35 110.86 31.56 112.42L30.82 113.11C28.57 113.94 26.68 115.09 24.16 115.66C22.72 115.77 21.46 116.07 19.97 116.13C18.57 116.28 17.23 116.49 17.01 117.75C16.81 119.02 18.27 118.74 18.49 119.61C19.36 119.87 19.4 120.92 20.22 121.23C21.23 122.53 22.67 123.41 23.67 124.71C25.78 127.21 28.2 129.42 30.33 131.9C31.34 131.97 31.51 132.99 32.05 133.53C33.86 135.35 35.91 136.74 37.48 138.63C38.85 139.59 39.84 140.89 41.42 141.65C41.91 142.27 42.54 142.76 43.4 143.04C44.14 143.36 44.14 143.97 44.14 143.97C44.72 144.04 44.59 144.77 45.36 144.66C47.5 145.38 49.53 144.97 51.53 144.43C52.18 143.89 52.5 143.02 53.01 142.34C53.21 141.37 54.21 141.15 54.24 140.02L54.16 139.71L55.29 140.51L55.27 140.72L52.52 164.22C52.13 164.02 51.59 163.96 51.28 163.68C49.83 162.41 48.27 160.9 46.6 160.21C44.72 158.49 42.83 156.8 39.94 156.03C37.11 153.67 34.3 151.28 31.81 148.61C27.31 145.8 23.19 142.64 18.74 139.79C14.69 136.73 12.58 135.15 12.58 135.15C11.79 134.11 10.57 133.48 9.62 132.6C8.66 131.8 7.9 130.82 6.66 130.28C6.34 129.34 5.52 128.88 4.93 128.19C4.45 127.4 3.81 126.77 3.21 126.1C2.12 124.65 0.76 123.46 0 121.7V119.61C1.01 116.07 2.6 113.08 3.7 109.63C5.45 107.8 6.71 105.5 8.63 103.83C10.32 102.02 11.57 99.79 13.32 98.03C13.07 95.86 14.05 94.86 14.55 93.39C15.77 92.12 17.16 91.24 18.74 90.15C19.16 89.85 19.58 89.27 20.22 89.22C20.98 88.46 21.46 87.44 22.44 86.9C23.97 83.78 26.28 81.38 27.62 78.08C29.63 75.42 30.76 71.91 32.3 68.8C33.33 67.53 34.44 66.33 35.25 64.86C36.3 64.75 36.39 63.76 37.23 63.46C37.68 62.8 38.63 62.62 38.96 61.84C41.43 60.61 43.91 59.38 46.6 58.36C49.73 57.83 52.56 57.01 55.97 56.74L56.01 56.72Z M130.49 170.78C132.17 177.07 133.49 183.92 132.65 191.06C132.66 199.5 133.54 207.4 133.13 215.65C132.97 219.12 132.94 222.69 132.89 226.32C132.96 227.11 133.02 227.91 133.38 228.41C132.99 229.36 133.24 230.91 132.89 231.89C134.15 236.43 133.07 241.88 133.38 247.44C133.64 248.82 135.03 249.13 135.35 250.45V255.56C134.8 257.51 134.58 259.78 133.87 261.59V275.28C133.57 276.61 133.09 277.79 132.4 278.76C132.46 279.71 133.14 280.06 133.13 281.08V291.52C133.24 292.61 132.29 292.73 132.4 293.83C132.52 294.89 131.9 295.23 131.65 295.92C131.74 297.86 131.32 299.32 130.42 300.33C129.59 300.72 128.91 301.13 127.71 301.26L126.97 301.03L126.48 301.26L125 301.03C124.05 301.1 123.15 301.52 122.29 301.49C120.94 301.45 119.92 300.91 118.83 300.56C117.23 315.14 114.84 328.97 113.16 343.48C113.18 344.25 114.39 343.88 114.15 344.88C114.09 345.7 114.61 345.99 114.64 346.73L115.63 347.66C116.41 348.34 118.08 347.53 118.09 349.28C119.05 349.16 119.3 349.7 120.32 349.51C120.91 350.1 120.07 350.64 119.82 351.13C121.4 351.59 122.03 352.93 123.03 353.92C123.69 354.1 124.2 354.7 124.76 355.08C125.26 355.43 126.45 355.43 126.24 356.47C125 356.8 123.77 355.28 122.53 354.85C122.65 355.7 122.82 356 123.52 356.71C124.22 357.12 124.53 357.93 125.98 357.63C125.52 358.44 126.26 358.71 126.72 359.26C127.47 359.64 128.05 360.18 129.43 359.96C129.69 361.02 130.73 361.37 131.41 362.05C132.02 362.24 132.73 362.34 133.63 362.27C134.01 362.77 134.49 363.16 135.11 363.43C135.89 363.79 136.19 363.52 137.08 363.43C138.01 363.72 138.5 364.42 139.54 364.59C140.5 364.71 140.74 364.18 141.76 364.36C145.06 365.05 148.61 365.49 150.15 367.84C150.82 369.91 150.45 371.31 150.39 373.64C149.21 375.08 146.63 375.2 144.48 375.73C142.72 375.84 141.33 375.6 140.04 375.26C124.91 375.33 111.6 372.95 98.12 371.09C94.77 370.63 91.28 370.43 88.51 369.23C88.04 365.68 89.64 362.11 90.23 358.8C90.77 355.11 92.15 352.24 93.69 349.51C93.9 348.16 93.97 346.69 94.43 345.57C94.37 344.43 95.87 344.77 96.4 344.18C96.88 335.2 95.76 325.77 94.92 317.26C93.77 314.48 92.56 311.75 91.23 309.15C90.86 305.07 90.31 300.08 91.23 296.16C89.52 295.2 88.24 293.86 87.52 291.98C87.29 289.75 88.27 288.77 87.77 286.88C88.41 285.55 88.69 283.88 89.5 282.7C88.49 277.61 89.23 270.88 89.01 265.06C89.12 264.1 89.47 263.35 89.74 262.51V244.88C88.65 246.1 88.31 248.02 87.28 249.29C86.64 252.33 85.49 254.89 85.55 258.57C84.85 260.95 84.54 264.32 84.81 266.92C84.53 268.12 84.22 269.3 83.82 270.41C83.74 271.33 84.27 271.69 84.08 272.73C83.49 274.65 82.95 276.62 82.35 278.53C81.8 280.41 81.49 282.51 80.37 283.86C80.4 287.75 78.89 290.19 78.15 293.37C77.26 294.53 76.08 295.44 74.71 296.16C72.01 296.14 68.55 296.92 66.32 295.69C67.14 303.83 65.9 311.98 64.35 318.66C62.82 321.09 61.13 323.7 60.16 326.78C59.17 329.88 58.62 333.24 57.69 336.53C56.43 343.38 55.35 350.4 55.23 358.33C55.92 359.69 57.1 360.59 57.94 361.81C58.29 363.1 59.16 363.91 59.17 365.52C59.9 366.54 61.23 367 61.63 368.31C61.12 368.77 60.54 367.98 59.91 367.84C60.3 372.27 61.15 376.26 62.13 380.13C62.73 381.2 64.3 381.35 64.84 382.46C65.04 383.66 65.35 385.3 64.6 386.17C65.15 387.24 64.83 389.26 64.35 390.11C62.27 390.56 60.14 390.94 58.19 391.5C56.82 391.63 56.36 390.9 55.23 390.81C54.12 390.56 53.29 391.75 52.76 391.27C51.59 391.37 50.66 391.24 50.3 390.58C49.47 390.73 49.03 391.24 47.83 391.05C46.71 391.32 47.05 390.23 46.35 390.11C45.47 390.05 45.16 390.54 44.38 390.58C43.72 390.35 43.42 389.78 42.65 389.65H40.44C39.27 388.58 36.57 388.96 36 387.33L35.75 386.86C35.58 385.32 35.9 384.22 36.74 383.61C36.32 383.23 36.54 382.25 36.49 381.53C36.8 380.74 36.92 379.77 37.23 378.97C37.47 375.1 37.55 371.08 38.71 368.07C39.59 364.88 41.04 362.23 42.41 359.49C42.29 358.65 41.84 357.96 41.66 357.17C41.16 354.87 41.21 352.1 40.92 349.51C40.57 346.16 40.11 342.83 39.94 339.31C39.48 329.69 39.47 319.31 39.45 309.84C39.45 306.26 40.45 302.55 41.18 299.17C41.42 298.01 41.38 296.76 41.66 295.69C42.1 294.09 43.13 292.04 43.88 289.66C42.16 289.47 40.18 289.58 37.97 289.66C35.52 289.03 33.92 287.6 33.04 285.48V283.4C33.48 280.02 34.92 277.58 35.51 274.35C36.16 273.66 36.46 272.62 36.98 271.8C37.8 268.07 38.65 264.39 40.68 261.82C41.27 259.13 41.52 256.12 42.41 253.7C42.58 252.24 42.98 251 43.64 249.99C43.65 248.37 44.45 247.51 44.87 246.28C44.48 242.61 44.99 239.27 44.63 235.61C45.22 233.99 45.46 232.06 45.61 230.04C47 227.4 47.55 224.46 48.08 221.45C49.18 215.17 49.62 208.49 51.53 202.89C52.78 199.25 54.23 196.61 54.48 192.45C54.09 191.44 54.16 189.98 53.74 188.97C54.02 187.99 54.03 186.77 53.99 185.49C53.86 184.38 53.47 183.51 53.26 182.48C53.83 178.65 53.47 175.02 53.49 170.78Z"
+      };
+
+      const SILHOUETTE_REGIONS = [
+        { key: "head", label: "Голова и шея", defaultSysId: 3, systems: [2, 3] },
+        { key: "chest", label: "Грудная клетка", defaultSysId: 4, systems: [4, 7] },
+        { key: "abdomen", label: "Брюшная полость", defaultSysId: 6, systems: [6] },
+        { key: "limbs", label: "Конечности и опора", defaultSysId: 5, systems: [1, 5] }
+      ];
+
+      const SYSTEMS = [
+        {
+          id: 1,
+          short: "Рост тела",
+          title: "Рост тела и возрастные периоды",
+          color: "var(--c-1)",
+          colorHex: "#0d9488",
+          soft: "var(--c-1-soft)",
+          regionKey: "limbs",
+          thesis: "Переход от детства к взрослому телу с резким вытягиванием длины тела и разными темпами созревания у девочек и мальчиков.",
+          kpis: [
+            { val: "6–12 см/год", lbl: "«Скачок роста»" },
+            { val: "10–12 / 12–14", lbl: "Старт: Д / М (лет)" },
+            { val: "I–V стадии", lbl: "Шкала Таннера" }
+          ],
+          tooltipNorm: "Прибавка роста: 6–10 см/год (Д) • 8–12 см/год (М)",
+          norms: [
+            "<strong>Три этапа подросткового возраста:</strong> ранний (10–12 лет), средний (13–15 лет) и поздний (16–18 лет).",
+            "<strong>Пубертатный «скачок роста»:</strong> у девочек начинается раньше (10–12 лет), прибавка в пике составляет 6–10 см/год; у мальчиков — в 12–14 лет, прибавка достигает 8–12 см/год (иногда до 15 см).",
+            "<strong>Биологический возраст:</strong> реальная степень зрелости организма может отличаться от паспортного возраста на 1–2 года в норме.",
+            "<strong>Шкала Таннера:</strong> стандартная шкала из 5 стадий (от I — до начала полового созревания до V — взрослое состояние) для оценки развития молочных желёз, наружных половых органов и оволосения."
+          ],
+          howItWorks: [
+            "Сначала вытягиваются кисти и стопы, затем голени и предплечья, и только потом туловище — поэтому подросток временно кажется длинноруким и длинноногим.",
+            "Рост и вес оценивают не «на глаз», а по специальным возрастным таблицам (перцентилям) и индексу массы тела (ИМТ — отношение веса в кг к квадрату роста в метрах).",
+            "У девочек зоны роста закрываются раньше, и после начала регулярных менструаций они обычно вырастают ещё лишь на 5–7 см."
+          ],
+          paramedic: [
+            "Если 13-летний мальчик ниже одноклассников на голову, но у него ещё I–II стадия по Таннеру, чаще всего это нормальный поздний старт созревания (особенно если так же рос отец).",
+            "<strong>Тревожные признаки:</strong> прибавка роста менее 4 см в год в подростковом возрасте, резкая потеря или скачок веса, а также полное отсутствие признаков созревания после 13 лет у девочек и 14 лет у мальчиков — повод направить к педиатру или эндокринологу.",
+            "На медосмотре объясняйте подростку и родителям, что разная скорость роста у сверстников — норма."
+          ],
+          ageDetails: {
+            "10-12": {
+              priority: true,
+              status: "Высокая активность (старт у девочек)",
+              text: "У большинства девочек стартует «скачок роста» и появляются первые признаки полового созревания. Мальчики в этом возрасте обычно ещё растут ровно — около 5 см в год.",
+              tip: "Сверьте рост и вес по таблицам для пола и возраста, чтобы не принять ранний старт девочки за избыточный рост."
+            },
+            "13-15": {
+              priority: true,
+              status: "Пик роста у мальчиков",
+              text: "Мальчики стремительно обгоняют сверстниц в росте (до 10–12 см в год), меняются пропорции тела. У девочек темп роста постепенно замедляется.",
+              tip: "Уточняйте, хватает ли в рационе белка и сна: при таком быстром вытягивании часто появляется слабость и дефицит массы."
+            },
+            "16-18": {
+              priority: false,
+              status: "Завершение роста",
+              text: "Костные зоны роста почти закрылись. Рост в длину практически останавливается, фигура приобретает взрослые пропорции, укрепляется мышечная масса.",
+              tip: "Оцените ИМТ и готовность к нагрузкам — на этом этапе задержка роста уже требует исключения гормональных причин."
+            }
+          },
+          mapNode: { type: "stadiometer" },
+          icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M8 6h8M9 10h6M8 14h8M9 18h6"/></svg>`
+        },
+        {
+          id: 2,
+          short: "Гормоны",
+          title: "Гормональная (эндокринная) система",
+          color: "var(--c-2)",
+          colorHex: "#d97706",
+          soft: "var(--c-2-soft)",
+          regionKey: "head",
+          thesis: "Запуск «командного центра» в мозге, который включает половые железы, ускоряет обмен веществ и меняет кожу.",
+          kpis: [
+            { val: "Гипофиз", lbl: "Главный переключатель" },
+            { val: "СТГ + Т4", lbl: "Рост и обмен веществ" },
+            { val: "Сальные железы", lbl: "Причина акне" }
+          ],
+          tooltipNorm: "Ключевые: гипофиз → половые железы, щитовидная, надпочечники",
+          norms: [
+            "<strong>Главный переключатель:</strong> гипофиз (небольшая управляющая железа у основания мозга) начинает выделять сигнальные гормоны, которые «будят» яичники у девочек и яички у мальчиков.",
+            "<strong>Надпочечники:</strong> включаются даже чуть раньше половых желёз (в 8–10 лет), вызывая появление пота со взрослым запахом и первых волос в подмышках.",
+            "<strong>Щитовидная железа и гормон роста (СТГ):</strong> в подростковом возрасте работают на повышенной мощности, обеспечивая энергией быстрый рост тканей."
+          ],
+          howItWorks: [
+            "Гормоны — это химические «письма», которые кровь разносит к органам. Гормон роста заставляет кости удлиняться, а щитовидная железа задаёт скорость обмена веществ.",
+            "Под действием половых гормонов (особенно андрогенов, которые есть и у юношей, и у девушек) сальные железы кожи вырабатывают больше густого кожного сала. Поры закупориваются, и появляются подростковые прыщи (акне).",
+            "У девушек устанавливается менструальный цикл: первые 1–2 года он может быть нерегулярным, пока система связи между мозгом и яичниками налаживается."
+          ],
+          paramedic: [
+            "<strong>Прыщи (акне):</strong> объясните подростку, что это связано с гормональной перестройкой, а не с «грязной кожей». Нельзя выдавливать воспаления (риск занести инфекцию). При тяжёлых узлах направьте к дерматологу.",
+            "Обращайте внимание на увеличение щитовидной железы (припухлость на передней поверхности шеи), резкую утомляемость, дрожь в руках или необъяснимое похудение/набор веса.",
+            "Предупредите о необходимости йода в питании (йодированная соль, морская рыба) для нормальной работы щитовидной железы."
+          ],
+          ageDetails: {
+            "10-12": {
+              priority: true,
+              status: "Высокая активность (запуск)",
+              text: "Гипофиз подаёт первый сигнал. Надпочечники и половые железы начинают вырабатывать гормоны, появляется запах пота, кожа на лице становится жирнее.",
+              tip: "Поддержите подростка в вопросах гигиены кожи и объясните родителям, что перепады настроения связаны с началом гормональной перестройки."
+            },
+            "13-15": {
+              priority: true,
+              status: "Гормональный пик",
+              text: "Максимальный уровень гормона роста и половых гормонов. У многих подростков усиливаются высыпания на коже, у девушек начинаются первые менструации (менархе).",
+              tip: "Спрашивайте девушек о регулярности и болезненности цикла; сильные боли или задержка менструаций после 15 лет — повод для осмотра гинеколога."
+            },
+            "16-18": {
+              priority: false,
+              status: "Выход на плато",
+              text: "Гормональный фон выравнивается, менструальный цикл становится стабильным, активность сальных желёз постепенно снижается.",
+              tip: "Если выраженное акне или сбои цикла сохраняются к 17–18 годам, нужна консультация эндокринолога."
+            }
+          },
+          mapNode: { bx: 256, by: 72 },
+          icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 0-4 4v2a4 4 0 0 0 8 0V6a4 4 0 0 0-4-4z"/><path d="M6 14c0 3.3 2.7 6 6 6s6-2.7 6-6"/></svg>`
+        },
+        {
+          id: 3,
+          short: "Мозг и нервы",
+          title: "Нервная система и мозг",
+          color: "var(--c-3)",
+          colorHex: "#6366f1",
+          soft: "var(--c-3-soft)",
+          regionKey: "head",
+          thesis: "«Генеральная уборка» лишних нервных связей, сильные эмоции и естественный сдвиг времени засыпания.",
+          kpis: [
+            { val: "8–10 часов", lbl: "Норма сна в сутки" },
+            { val: "+1,5–2 часа", lbl: "Сдвиг гормона сна" },
+            { val: "До 20–24 лет", lbl: "Дозревание лобных долей" }
+          ],
+          tooltipNorm: "Сон: 8–10 ч/сут • Позднее выделение мелатонина",
+          norms: [
+            "<strong>Норма сна:</strong> подростку необходимо 8–10 часов сна (оптимально около 9 часов). Хронический недосып снижает внимание и иммунитет.",
+            "<strong>Сдвиг биологических часов:</strong> гормон сна (мелатонин) начинает вырабатываться на 1,5–2 часа позже, чем у детей и взрослых — ближе к 23:00.",
+            "<strong>Вегетативная нервная система (ВНС):</strong> отвечает за работу внутренних органов, тонус сосудов и потоотделение; в 12–16 лет она реагирует на стресс слишком резко."
+          ],
+          howItWorks: [
+            "В мозге подростка идёт <strong>«генеральная уборка»</strong>: ненужные и редко используемые связи между нервными клетками удаляются, а нужные укрепляются и покрываются защитной оболочкой, чтобы сигналы бежали быстрее.",
+            "<strong>Почему эмоции сильнее самоконтроля:</strong> центры эмоций (глубокие отделы мозга) созревают быстро, а лобные доли (отвечают за торможение, планирование и оценку риска) формируются последними. Поэтому подросток сначала чувствует и делает, а потом оценивает последствия.",
+            "Из-за сдвига выработки мелатонина подросток физически не может уснуть в 21:30, а ранний подъём в школу в 6:30 приходится на фазу глубокого сна."
+          ],
+          paramedic: [
+            "Жалобы на потливость ладоней, ком в горле при волнении, красные пятна на шее, быструю утомляемость и головные боли напряжения часто связаны с перестройкой ВНС и недосыпом.",
+            "Объясните родителям и студентам: трудности с утренним подъёмом — не всегда лень, а особенность биологических часов. Помогает отказ от ярких экранов за 1 час до сна.",
+            "<strong>Красные флаги:</strong> стойкое подавленное настроение более 2 недель, резкая замкнутость, нарушения сна и аппетита или частые мигрени требуют консультации невролога или психолога."
+          ],
+          ageDetails: {
+            "10-12": {
+              priority: false,
+              status: "Начало перестройки связей",
+              text: "Мозг готовится к «генеральной уборке» связей. Появляется повышенная чувствительность к оценке сверстников, первые проявления утомляемости от школьных нагрузок.",
+              tip: "Напоминайте о режиме дня и прогулках на дневном свете — это помогает биологическим часам не сбиваться."
+            },
+            "13-15": {
+              priority: true,
+              status: "Пик эмоциональности",
+              text: "Эмоциональные центры работают на максимуме, а лобные доли ещё догоняют. Ярко выражены вегетативные реакции: потливость, перепады настроения, сдвиг сна к полуночи.",
+              tip: "При жалобах на головную боль обязательно уточняйте, сколько часов подросток спит и сколько времени проводит за экраном."
+            },
+            "16-18": {
+              priority: true,
+              status: "Укрепление самоконтроля",
+              text: "Лобные доли активно берут управление на себя: улучшается способность планировать, оценивать риски и сдерживать импульсы. Работа ВНС становится ровнее.",
+              tip: "В выпускных классах главный риск — стресс от экзаменов и хронический недосып. Следите за признаками переутомления."
+            }
+          },
+          mapNode: { bx: 266, by: 42 },
+          icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 2A4.5 4.5 0 0 0 5 6.5c0 .7.2 1.4.5 2A4 4 0 0 0 4 12c0 1.7 1 3.1 2.5 3.7A4.5 4.5 0 0 0 11 21h1V2h-2.5z"/><path d="M14.5 2A4.5 4.5 0 0 1 19 6.5c0 .7-.2 1.4-.5 2A4 4 0 0 1 20 12c0 1.7-1 3.1-2.5 3.7A4.5 4.5 0 0 1 13 21h-1V2h2.5z"/></svg>`
+        },
+        {
+          id: 4,
+          short: "Сердце и дыхание",
+          title: "Сердечно-сосудистая и дыхательная системы",
+          color: "var(--c-4)",
+          colorHex: "#e11d48",
+          soft: "var(--c-4-soft)",
+          regionKey: "chest",
+          thesis: "«Юношеское сердце» растёт быстрее сосудов, а объём лёгких увеличивается: важно отличать временные шумы и перепады давления от болезней.",
+          kpis: [
+            { val: "60–90 уд/мин", lbl: "Норма ЧСС (10–18)" },
+            { val: "110–135 / 70–85", lbl: "АД к 14–18 годам" },
+            { val: "14–18 / мин", lbl: "ЧДД • ЖЕЛ 3,0–4,2 л" }
+          ],
+          tooltipNorm: "ЧСС: 66–85 уд/мин • АД: 110–135 / 70–85 • ЧДД: 14–18/мин",
+          norms: [
+            "<strong>Пульс (ЧСС — частота сердечных сокращений):</strong> в 10–12 лет составляет 75–90 уд/мин; в 12–18 лет постепенно замедляется до 66–85 уд/мин (к 18 годам как у взрослого — 60–80).",
+            "<strong>Артериальное давление (АД):</strong> в 10–12 лет в среднем 100–120 / 65–77 мм рт. ст.; в 12–18 лет — 110–135 / 70–85 мм рт. ст.",
+            "<strong>«Юношеское сердце»:</strong> объём сердца увеличивается почти в 2 раза, а просвет крупных сосудов не всегда успевает за этим ростом.",
+            "<strong>Частота дыхания (ЧДД):</strong> в 10–12 лет составляет 16–22 в минуту, в 12–18 лет замедляется до 14–18 в минуту (как у взрослого).",
+            "<strong>Жизненная ёмкость лёгких (ЖЕЛ — объём самого глубокого выдоха):</strong> растёт с ~1,8–2,2 л в 10–12 лет до 3,0–4,2 л к 17–18 годам."
+          ],
+          howItWorks: [
+            "Сердце становится мощнее и выбрасывает больше крови в ещё относительно узкие сосуды — из-за этого в покое может временно повышаться давление (подростковая склонность к колебаниям АД) и появляться лёгкий шум при выслушивании.",
+            "<strong>Головокружения при резком вставании:</strong> из-за незрелого тонуса сосудов при быстром переходе из положения лёжа в положение стоя кровь на пару секунд отливает к ногам, и мозгу временно не хватает кислорода (темнеет в глазах).",
+            "Грудная клетка расширяется, дыхание становится глубже и реже. У юношей под действием тестостерона быстро растёт гортань и удлиняются голосовые связки — поэтому голос «ломается» и становится ниже."
+          ],
+          paramedic: [
+            "<strong>Безопасные (функциональные) шумы:</strong> обычно мягкие, негрубые, слышны на верхушке сердца, не сопровождаются одышкой, синюшностью губ и отёками. Но при первичном выявлении шума подростка всё равно направляют на ЭКГ и УЗИ сердца.",
+            "При жалобах на потемнение в глазах по утрам научите подростка не вскакивать с кровати резко: сначала сесть, пошевелить стопами 10–15 секунд и только потом вставать; пить достаточно воды.",
+            "<strong>Тревожные признаки:</strong> обмороки или одышка при обычной нагрузке, боли в груди, пульс выше 100 или ниже 50 уд/мин в покое, стойкое АД выше 135–140/85–90 мм рт. ст. при повторных измерениях.",
+            "Обращайте внимание на состояние верхних дыхательных путей (хронический тонзиллит, аллергический ринит) и напоминайте о дыхательной гимнастике при частых простудах."
+          ],
+          ageDetails: {
+            "10-12": {
+              priority: false,
+              status: "Рост грудной клетки и урежение пульса",
+              text: "Сердце работает ещё в детском ритме (ЧСС около 80–90 уд/мин), дыхание относительно частое (16–22 в минуту). Начинается расширение грудной клетки и подготовка к усилению кровообращения.",
+              tip: "Используйте детскую или подростковую манжету подходящего размера при измерении АД — слишком широкая занизит результат."
+            },
+            "13-15": {
+              priority: true,
+              status: "«Юношеское сердце» и ломка голоса",
+              text: "Рост тела опережает созревание сосудистого тонуса: чаще всего встречаются функциональные шумы, утренние головокружения и перепады АД. У мальчиков меняется голос, активно растёт ЖЕЛ.",
+              tip: "Измеряйте АД на обеих руках после 5 минут спокойного сидения. Однократное повышение из-за волнения ещё не диагноз."
+            },
+            "16-18": {
+              priority: true,
+              status: "Выход на взрослые нормы",
+              text: "Просвет сосудов догоняет размер сердца, пульс, давление (60–80 уд/мин; 110–130 / 70–85 мм рт. ст.), ЧДД и объём лёгких выходят на взрослые значения.",
+              tip: "Если к 17–18 годам сохраняется повышенное АД в покое или одышка при нагрузке, важно исключать артериальную гипертензию и патологию лёгких."
+            }
+          },
+          mapNode: { bx: 268, by: 114 },
+          icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`
+        },
+        {
+          id: 5,
+          short: "Кости и мышцы",
+          title: "Кости, мышцы и суставы (ОДА)",
+          color: "var(--c-5)",
+          colorHex: "#059669",
+          soft: "var(--c-5-soft)",
+          regionKey: "limbs",
+          thesis: "Кости вытягиваются быстрее, чем крепнут мышцы и связки — отсюда риск сутулости и боли под коленом.",
+          kpis: [
+            { val: "До 45% массы", lbl: "Накопление кальция" },
+            { val: "16–20 лет", lbl: "Закрытие зон роста" },
+            { val: "Колено / спина", lbl: "Главные зоны риска" }
+          ],
+          tooltipNorm: "Зоны роста открыты до 16–20 лет • Пик накопления кальция",
+          norms: [
+            "<strong>Накопление прочности костей:</strong> в 10–18 лет организм закладывает до 40–50% всей взрослой прочности костной ткани (главный период накопления кальция и витамина D).",
+            "<strong>Зоны роста костей:</strong> мягкие хрящевые участки на концах длинных костей, за счёт которых кость растёт в длину; полностью окостеневают к 16–20 годам.",
+            "<strong>Сколиоз и осанка:</strong> при осмотре спины у здорового подростка плечи, лопатки и таз расположены симметрично на одном уровне."
+          ],
+          howItWorks: [
+            "Кости рук и ног вытягиваются скачками, а мышцы и сухожилия временно не успевают растянуться и набрать силу. Из-за этого возникает «подростковая неловкость» и повышенная нагрузка на места крепления сухожилий.",
+            "<strong>Болезнь Осгуда–Шляттера:</strong> при активном росте и занятиях спортом (бег, прыжки, футбол) сильная мышца бедра постоянно тянет за ещё мягкий бугорок кости прямо под коленной чашечкой. Возникает болезненная шишка и местное воспаление.",
+            "<strong>«Боли роста»:</strong> ноющие ощущения в голенях или бёдрах по вечерам после активного дня — суставы при этом не краснеют и не опухают."
+          ],
+          paramedic: [
+            "<strong>Обязательный тест на сколиоз:</strong> попросите подростка наклониться вперёд со свободно опущенными руками (тест в наклоне) и посмотрите вдоль спины — нет ли выпячивания рёбер с одной стороны. При сутулости (круглая спина) и сколиозе — направьте к ортопеду и на ЛФК.",
+            "При жалобе на боль и шишку под коленом (болезнь Осгуда–Шляттера) порекомендуйте временно снизить прыжковые нагрузки и обратиться к травматологу-ортопеду; обычно состояние полностью проходит после закрытия зон роста.",
+            "<strong>Опасные боли:</strong> если сустав горячий на ощупь, отёкший, болит утром со скованностью или мешает наступать на ногу — это не «боли роста», нужно срочное обследование."
+          ],
+          ageDetails: {
+            "10-12": {
+              priority: false,
+              status: "Закладка осанки",
+              text: "Мышцы ещё детские, а нагрузка на спину в школе растёт. Начинается активное накопление кальция в костях.",
+              tip: "Проверьте высоту парты и посадку с рюкзаком (носить на двух лямках) — в этом возрасте легче всего поправить осанку."
+            },
+            "13-15": {
+              priority: true,
+              status: "Максимальная уязвимость ОДА",
+              text: "Длинные кости вытягиваются на пике скорости, мышцы не успевают, связки натянуты. Самый частый возраст для прогрессирования сколиоза и болезни Осгуда–Шляттера.",
+              tip: "Проводите осмотр спины в наклоне на каждом профосмотре и спрашивайте спортсменов о болях под коленом и в пятках."
+            },
+            "16-18": {
+              priority: false,
+              status: "Укрепление скелета",
+              text: "Зоны роста постепенно закрываются, мышечная масса (особенно у юношей) активно нарастает, боли в области коленных бугорков стихают.",
+              tip: "Напомните о важности силовой выносливости спины и достаточного поступления кальция и витамина D."
+            }
+          },
+          mapNode: { bx: 230, by: 292 },
+          icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 10c.7-.7 1.7-1 2.5-.5.8.5 1 1.6.5 2.5-.5.8-1.5 1-2.5.5l-7 7c.5 1 .3 2-.5 2.5-.8.5-1.9.3-2.5-.5-.6-.8-.4-1.8.3-2.5-.7.7-1.7.5-2.3-.3-.6-.8-.4-1.9.5-2.5.8-.5 1.8-.3 2.5.5l7-7c-.5-1-.3-2 .5-2.5.8-.5 1.9-.3 2.5.5.6.8.4 1.8-.3 2.5z"/></svg>`
+        },
+        {
+          id: 6,
+          short: "ЖКТ",
+          title: "Пищеварительная система (ЖКТ)",
+          color: "var(--c-6)",
+          colorHex: "#0284c7",
+          soft: "var(--c-6-soft)",
+          regionKey: "abdomen",
+          thesis: "Резкий рост потребности в энергии, белке и железе при повышенной уязвимости слизистой желудка.",
+          kpis: [
+            { val: "1–1,5 л", lbl: "Объём желудка" },
+            { val: "Белок + Fe", lbl: "Потребность в росте" },
+            { val: "Режим питания", lbl: "Защита слизистой" }
+          ],
+          tooltipNorm: "Желудок: 1–1,5 л • Потребность в белке, кальции и железе",
+          norms: [
+            "<strong>Пищеварение:</strong> объём желудка увеличивается до 1–1,5 л, усиливается выработка желудочного сока и ферментов поджелудочной железы.",
+            "<strong>Потребность в нутриентах:</strong> в период скачка роста резко возрастает потребность в белке, кальции, витамине D и железе (особенно у девушек после начала менструаций)."
+          ],
+          howItWorks: [
+            "Из-за бурного роста тела подросток часто испытывает сильный голод. Если питаться на бегу, всухомятку и пропускать завтраки, соляная кислота легко раздражает слизистую желудка.",
+            "Вегетативные и гормональные колебания влияют на моторику кишечника и желчного пузыря, что может вызывать спазмы и дискомфорт в животе на фоне учебного стресса."
+          ],
+          paramedic: [
+            "При жалобах на утомляемость, бледность и головокружение у девушек-подростков обязательно проверяйте уровень гемоглобина и ферритина — часто развивается скрытый дефицит железа.",
+            "Спрашивайте о режиме питания: ночные перекусы, энергетики и газировка натощак — частая причина болей в верхней части живота (гастрита)."
+          ],
+          ageDetails: {
+            "10-12": {
+              priority: false,
+              status: "Рост аппетита",
+              text: "Аппетит постепенно растёт вместе с началом вытягивания тела, формируются устойчивые пищевые привычки.",
+              tip: "Формируйте привычку к горячему завтраку и полноценному приёму белковой пищи."
+            },
+            "13-15": {
+              priority: false,
+              status: "Повышенный аппетит и риск гастрита",
+              text: "Резко возрастает потребность в белке, кальции и железе. Нередко проявляются первые боли в желудке и дискинезия желчевыводящих путей из-за нерегулярного питания.",
+              tip: "Уточняйте у девушек обильность менструаций (профилактика анемии) и контролируйте отказ от энергетических напитков."
+            },
+            "16-18": {
+              priority: true,
+              status: "Выход ЖКТ на взрослый объём",
+              text: "Объём желудка достигает взрослых значений (до 1,5 л). На первый план выходит профилактика хронического гастрита и язвенной болезни при учебном стрессе.",
+              tip: "Перед поступлением в вуз/колледж уточните наличие жалоб на изжогу, тяжесть или боли натощак."
+            }
+          },
+          mapNode: { bx: 256, by: 158 },
+          icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4c0 3 2 4 2 7s-3 3-3 7c0 2.2 1.8 3 4 3h4c2.5 0 4-1.5 4-4 0-3.5-3-4.5-3-8 0-2.5 1.5-3.5 1.5-5"/><path d="M10 14h4"/></svg>`
+        },
+        {
+          id: 7,
+          short: "Иммунитет",
+          title: "Иммунная система",
+          color: "var(--c-7)",
+          colorHex: "#7c3aed",
+          soft: "var(--c-7-soft)",
+          regionKey: "chest",
+          thesis: "Перестройка иммунной защиты, возрастное уменьшение тимуса и изменение реактивности организма на фоне гормональных сдвигов.",
+          kpis: [
+            { val: "Тимус ↓", lbl: "Инволюция железы" },
+            { val: "14 лет", lbl: "Плановая ревакцинация" },
+            { val: "Антитела", lbl: "Взрослая иммунная память" }
+          ],
+          tooltipNorm: "Пик тимуса к 10–12 годам → постепенная перестройка к 18",
+          norms: [
+            "<strong>Тимус (вилочковая железа):</strong> главный «учебный центр» Т-лимфоцитов достигает максимума к началу пубертата (10–12 лет), а затем постепенно уменьшается и замещается жировой тканью.",
+            "<strong>Лимфоидная ткань:</strong> миндалины и лимфоузлы в подростковом возрасте постепенно уменьшаются по сравнению с детством, переходя к взрослому типу реагирования.",
+            "<strong>Вакцинация:</strong> в 14 лет по национальному календарю проводится плановая ревакцинация против дифтерии, столбняка и полиомиелита."
+          ],
+          howItWorks: [
+            "Возрастное уменьшение тимуса — нормальный переход от детского к взрослому иммунитету. Иммунная система учится обходиться накопленной «памятью» и антителами.",
+            "Половые гормоны влияют на активность иммунных клеток: в момент гормональной встряски могут обостряться старые очаги хронической инфекции, кожные проявления и аллергические реакции."
+          ],
+          paramedic: [
+            "Не забывайте про календарь прививок (ревакцинация в 14 лет против дифтерии, столбняка, полиомиелита) и регулярную проверку туберкулиновых проб / диаскинтеста.",
+            "При частых простудах или затяжных воспалениях проверяйте наличие хронических очагов инфекции (кариес, хронический тонзиллит) и дефицита сна или железа."
+          ],
+          ageDetails: {
+            "10-12": {
+              priority: false,
+              status: "Пик развития тимуса",
+              text: "Тимус находится на пике своих размеров, активно формируется клеточный иммунитет, лимфоидная ткань всё ещё очень реактивна.",
+              tip: "Контролируйте своевременность ежегодных скрининговых проб (диаскинтест) и санацию хронических очагов."
+            },
+            "13-15": {
+              priority: false,
+              status: "Начало перестройки защиты",
+              text: "На фоне роста половых гормонов начинается возрастная инволюция тимуса; возможны колебания иммунного ответа и изменение течения аллергий.",
+              tip: "Проверьте проведение плановой ревакцинации в 14 лет (дифтерия, столбняк, полиомиелит)."
+            },
+            "16-18": {
+              priority: true,
+              status: "Переход ко взрослому иммунитету",
+              text: "Тимус заметно уменьшается, иммунная система работает по взрослому типу за счёт накопленной иммунологической памяти. Важен контроль хронических очагов и аллергий.",
+              tip: "Перед поступлением в вуз/колледж проверьте прививочный сертификат и наличие всех плановых прививок."
+            }
+          },
+          mapNode: { bx: 252, by: 94 },
+          icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>`
+        }
+      ];
+
+      // State
+      let state = {
+        filterId: "all",
+        selectedAge: "10-12",
+        selectedSystemId: 1,
+        viewMode: "map",
+        theme: "light"
+      };
+
+      // Theme initialization (safe for file://)
+      function loadTheme() {
+        try {
+          const saved = localStorage.getItem("teen_anatomy_theme");
+          if (saved === "dark" || saved === "light") return saved;
+        } catch (e) {}
+        return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+
+      function applyTheme(theme) {
+        state.theme = theme;
+        document.documentElement.setAttribute("data-theme", theme);
+        document.getElementById("icon-sun").style.display = theme === "dark" ? "block" : "none";
+        document.getElementById("icon-moon").style.display = theme === "dark" ? "none" : "block";
+        try {
+          localStorage.setItem("teen_anatomy_theme", theme);
+        } catch (e) {}
+      }
+
+      // View Mode Switcher (Визуализация систем / Подробная информация)
+      function setViewMode(mode) {
+        state.viewMode = mode;
+        document.body.classList.toggle("view-map", mode === "map");
+        document.body.classList.toggle("view-cards", mode === "cards");
+        const tabMap = document.getElementById("tab-map");
+        const tabCards = document.getElementById("tab-cards");
+        tabMap.classList.toggle("active", mode === "map");
+        tabCards.classList.toggle("active", mode === "cards");
+        tabMap.setAttribute("aria-selected", mode === "map" ? "true" : "false");
+        tabCards.setAttribute("aria-selected", mode === "cards" ? "true" : "false");
+      }
+
+      document.getElementById("tab-map").addEventListener("click", () => setViewMode("map"));
+      document.getElementById("tab-cards").addEventListener("click", () => setViewMode("cards"));
+
+      // Filter Chips
+      function renderChips() {
+        const wrap = document.getElementById("filter-chips");
+        const allActive = state.filterId === "all" ? "active" : "";
+        let html = `<button type="button" class="chip ${allActive}" data-filter="all">Все системы</button>`;
+        SYSTEMS.forEach(s => {
+          const active = state.filterId === String(s.id) ? "active" : "";
+          html += `<button type="button" class="chip ${active}" data-filter="${s.id}"><span class="chip-dot" style="background:${s.colorHex}"></span>${s.short}</button>`;
+        });
+        wrap.innerHTML = html;
+
+        wrap.querySelectorAll(".chip").forEach(btn => {
+          btn.addEventListener("click", () => {
+            state.filterId = btn.dataset.filter;
+            renderChips();
+            renderCards();
+          });
+        });
+      }
+
+      function getFilteredSystems() {
+        if (state.filterId === "all") return SYSTEMS;
+        return SYSTEMS.filter(s => String(s.id) === state.filterId);
+      }
+
+      // Render Cards Grid
+      function renderCards() {
+        const grid = document.getElementById("cards-grid");
+        const list = getFilteredSystems();
+
+        grid.innerHTML = list.map(s => `
+          <article class="sys-card" style="--card-accent:${s.color};--card-accent-soft:${s.soft}" tabindex="0" data-open-id="${s.id}">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true">${s.icon}</div>
+              <div>
+                <h3 class="card-title">${s.title}</h3>
+              </div>
+            </div>
+            <p class="card-thesis">${s.thesis}</p>
+            <div class="card-kpis">
+              ${s.kpis.map(k => `<span class="kpi-pill"><strong>${k.val}</strong> ${k.lbl}</span>`).join("")}
+            </div>
+            <div class="card-footer">
+              <button type="button" class="btn-card-open" data-open-id="${s.id}">Изучить систему →</button>
+            </div>
+          </article>
+        `).join("");
+
+        grid.querySelectorAll(".sys-card").forEach(card => {
+          card.addEventListener("click", () => {
+            openDetailModal(Number(card.dataset.openId));
+          });
+          card.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openDetailModal(Number(card.dataset.openId));
+            }
+          });
+        });
+      }
+
+      // Update active visual state in-place (prevents DOM teardown during hover)
+      function syncActiveMapStyles() {
+        const activeSys = SYSTEMS.find(x => x.id === state.selectedSystemId);
+        const activeRegion = activeSys ? activeSys.regionKey : "";
+
+        document.querySelectorAll("#silhouette-parts .body-region").forEach(el => {
+          const isMatch = el.dataset.region === activeRegion;
+          el.classList.toggle("is-active", isMatch);
+          if (isMatch && activeSys) {
+            el.style.setProperty("--region-color", activeSys.colorHex);
+            el.style.setProperty("--region-soft", activeSys.soft);
+          } else {
+            el.style.removeProperty("--region-color");
+            el.style.removeProperty("--region-soft");
+          }
+        });
+
+        document.querySelectorAll("#svg-hotspots .hotspot-group").forEach(el => {
+          el.classList.toggle("is-selected", Number(el.dataset.sysId) === state.selectedSystemId);
+        });
+
+        document.querySelectorAll("#quick-pills .quick-pill").forEach(el => {
+          el.classList.toggle("active", Number(el.dataset.sysId) === state.selectedSystemId);
+        });
+      }
+
+      // Render Silhouette Regions from tn
+      function renderSilhouetteRegions() {
+        const group = document.getElementById("silhouette-parts");
+        const activeSys = SYSTEMS.find(x => x.id === state.selectedSystemId);
+        const activeRegion = activeSys ? activeSys.regionKey : "";
+
+        group.innerHTML = SILHOUETTE_REGIONS.map(reg => {
+          const pathData = tn[reg.key] || "";
+          const isActive = reg.key === activeRegion;
+          const styleAttr = isActive && activeSys
+            ? `--region-color:${activeSys.colorHex};--region-soft:${activeSys.soft};`
+            : "";
+          return `<path class="body-region ${isActive ? "is-active" : ""}"
+                        d="${pathData}"
+                        data-region="${reg.key}"
+                        style="${styleAttr}"
+                        role="button"
+                        tabindex="0"
+                        aria-label="${reg.label}" />`;
+        }).join("");
+
+        group.querySelectorAll(".body-region").forEach(el => {
+          const reg = SILHOUETTE_REGIONS.find(r => r.key === el.dataset.region);
+          if (!reg) return;
+          el.addEventListener("mouseenter", (e) => {
+            previewSystemOnMap(reg.defaultSysId);
+            showTooltip(reg.defaultSysId, e);
+          });
+          el.addEventListener("mousemove", (e) => positionTooltip(e));
+          el.addEventListener("mouseleave", hideTooltip);
+          el.addEventListener("click", () => selectSystemOnMap(reg.defaultSysId));
+          el.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              selectSystemOnMap(reg.defaultSysId);
+            }
+          });
+        });
+      }
+
+      // Render Interactive Stadiometer (for «Рост тела»), SVG Hotspots & Quick Pills
+      function renderMapNodes() {
+        const svgGroup = document.getElementById("svg-hotspots");
+        const pillsWrap = document.getElementById("quick-pills");
+        let svgHtml = "";
+        let pillsHtml = "";
+
+        SYSTEMS.forEach(s => {
+          const n = s.mapNode;
+          const ageInfo = s.ageDetails[state.selectedAge];
+          const isSelected = state.selectedSystemId === s.id;
+          const isPriority = ageInfo.priority;
+          const classes = [
+            "hotspot-group",
+            n.type === "stadiometer" ? "stadiometer-group" : "",
+            isSelected ? "is-selected" : "",
+            isPriority ? "is-priority" : ""
+          ].filter(Boolean).join(" ");
+
+          if (n.type === "stadiometer") {
+            svgHtml += `
+              <g class="${classes}" style="--node-color:${s.colorHex};--node-soft:${s.soft}" data-sys-id="${s.id}" tabindex="0" role="button" aria-label="${s.title}">
+                <rect class="stadiometer-bg" x="136" y="18" width="30" height="384" rx="8" />
+                <rect class="stadiometer-pulse" x="140" y="20" width="22" height="380" rx="6" />
+                <g class="stadiometer-lines">
+                  <line x1="152" y1="24" x2="152" y2="396" />
+                  <line x1="144" y1="24" x2="160" y2="24" />
+                  <line x1="147" y1="70" x2="152" y2="70" />
+                  <line x1="145" y1="116" x2="152" y2="116" />
+                  <line x1="147" y1="163" x2="152" y2="163" />
+                  <line x1="145" y1="210" x2="152" y2="210" />
+                  <line x1="147" y1="256" x2="152" y2="256" />
+                  <line x1="145" y1="303" x2="152" y2="303" />
+                  <line x1="147" y1="350" x2="152" y2="350" />
+                  <line x1="144" y1="396" x2="160" y2="396" />
+                </g>
+              </g>
+            `;
+          } else {
+            svgHtml += `
+              <g class="${classes}" style="--node-color:${s.colorHex}" data-sys-id="${s.id}" tabindex="0" role="button" aria-label="${s.title}">
+                <circle class="hotspot-pulse" cx="${n.bx}" cy="${n.by}" r="10" fill="${s.colorHex}" />
+                <circle class="hotspot-dot" cx="${n.bx}" cy="${n.by}" r="6.5" fill="${s.colorHex}" stroke="#ffffff" stroke-width="2" />
+              </g>
+            `;
+          }
+
+          pillsHtml += `
+            <button type="button" class="quick-pill ${isSelected ? "active" : ""}" style="--pill-color:${s.colorHex};--pill-soft:${s.soft}" data-sys-id="${s.id}">
+              <span class="quick-pill-dot"></span>
+              <span>${s.short}</span>
+            </button>
+          `;
+        });
+
+        svgGroup.innerHTML = svgHtml;
+        pillsWrap.innerHTML = pillsHtml;
+
+        renderSilhouetteRegions();
+
+        // Bind events on SVG nodes (hover updates inspector + tooltip)
+        svgGroup.querySelectorAll(".hotspot-group").forEach(node => {
+          const id = Number(node.dataset.sysId);
+          node.addEventListener("click", () => {
+            selectSystemOnMap(id);
+            hideTooltip();
+          });
+          node.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              selectSystemOnMap(id);
+            }
+          });
+          node.addEventListener("mouseenter", (e) => {
+            previewSystemOnMap(id);
+            showTooltip(id, e);
+          });
+          node.addEventListener("mousemove", (e) => positionTooltip(e));
+          node.addEventListener("mouseleave", hideTooltip);
+          node.addEventListener("focus", () => {
+            previewSystemOnMap(id);
+            showTooltipForNode(id, node);
+          });
+          node.addEventListener("blur", hideTooltip);
+        });
+
+        // Bind events on quick pills (hover + click)
+        pillsWrap.querySelectorAll(".quick-pill").forEach(btn => {
+          const id = Number(btn.dataset.sysId);
+          btn.addEventListener("mouseenter", () => previewSystemOnMap(id));
+          btn.addEventListener("click", () => selectSystemOnMap(id));
+        });
+      }
+
+      // Tooltip logic
+      const tooltipEl = document.getElementById("map-tooltip");
+      const stageEl = document.getElementById("atlas-stage");
+
+      function populateTooltip(id) {
+        const s = SYSTEMS.find(x => x.id === id);
+        if (!s) return;
+        const ageData = s.ageDetails[state.selectedAge];
+        document.getElementById("tt-dot").style.background = s.colorHex;
+        document.getElementById("tt-title").textContent = s.short;
+        document.getElementById("tt-norm").textContent = s.tooltipNorm;
+        document.getElementById("tt-status").textContent = `В ${state.selectedAge} лет: ${ageData.status.toLowerCase()}`;
+      }
+
+      function showTooltip(id, event) {
+        if (window.matchMedia("(hover: none)").matches) return;
+        populateTooltip(id);
+        tooltipEl.classList.add("visible");
+        tooltipEl.setAttribute("aria-hidden", "false");
+        positionTooltip(event);
+      }
+
+      function showTooltipForNode(id, nodeEl) {
+        populateTooltip(id);
+        const stageRect = stageEl.getBoundingClientRect();
+        const nodeRect = nodeEl.getBoundingClientRect();
+        tooltipEl.classList.add("visible");
+        tooltipEl.setAttribute("aria-hidden", "false");
+        clampTooltipCoords(nodeRect.left - stageRect.left + nodeRect.width / 2, nodeRect.top - stageRect.top);
+      }
+
+      function positionTooltip(event) {
+        const stageRect = stageEl.getBoundingClientRect();
+        const relX = event.clientX - stageRect.left;
+        const relY = event.clientY - stageRect.top;
+        clampTooltipCoords(relX, relY);
+      }
+
+      function clampTooltipCoords(relX, relY) {
+        const stageW = stageEl.clientWidth;
+        const stageH = stageEl.clientHeight;
+        const ttW = tooltipEl.offsetWidth || 248;
+        const ttH = tooltipEl.offsetHeight || 110;
+        let left = relX + 14;
+        let top = relY - ttH - 12;
+        if (left + ttW > stageW - 10) left = relX - ttW - 14;
+        if (left < 10) left = 10;
+        if (top < 10) top = relY + 18;
+        if (top + ttH > stageH - 10) top = stageH - ttH - 10;
+        tooltipEl.style.left = `${left}px`;
+        tooltipEl.style.top = `${top}px`;
+      }
+
+      function hideTooltip() {
+        tooltipEl.classList.remove("visible");
+        tooltipEl.setAttribute("aria-hidden", "true");
+      }
+
+      // Inspector Panel
+      function renderInspector() {
+        const s = SYSTEMS.find(x => x.id === state.selectedSystemId) || SYSTEMS[0];
+        const ageData = s.ageDetails[state.selectedAge];
+        const ins = document.getElementById("inspector-card");
+        ins.style.setProperty("--ins-color", s.color);
+        ins.style.setProperty("--ins-soft", s.soft);
+
+        ins.innerHTML = `
+          <div class="ins-head">
+            <div class="ins-title-row">
+              <div class="ins-icon" aria-hidden="true">${s.icon}</div>
+              <h3 class="ins-title">${s.title}</h3>
+            </div>
+            <span class="ins-status-badge">${ageData.priority ? "● " : "○ "}${ageData.status} (${state.selectedAge} лет)</span>
+          </div>
+
+          <div class="ins-kpis">
+            ${s.kpis.map(k => `
+              <div class="ins-kpi-tile">
+                <div class="ins-kpi-val">${k.val}</div>
+                <div class="ins-kpi-lbl">${k.lbl}</div>
+              </div>
+            `).join("")}
+          </div>
+
+          <div class="ins-age-box">
+            <h4>Что происходит в ${state.selectedAge} лет</h4>
+            <p>${ageData.text}</p>
+            <div class="ins-tip"><strong>Совет фельдшеру:</strong> ${ageData.tip}</div>
+          </div>
+
+          <div class="ins-actions">
+            <button type="button" class="btn-primary-accent" id="ins-open-card">Открыть карточку системы →</button>
+            <button type="button" class="btn-secondary" id="ins-to-list">Подробная информация</button>
+          </div>
+        `;
+
+        document.getElementById("ins-open-card").addEventListener("click", () => openDetailModal(s.id));
+        document.getElementById("ins-to-list").addEventListener("click", () => {
+          state.filterId = String(s.id);
+          renderChips();
+          renderCards();
+          setViewMode("cards");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      function previewSystemOnMap(id) {
+        if (state.selectedSystemId === id) return;
+        state.selectedSystemId = id;
+        syncActiveMapStyles();
+        renderInspector();
+      }
+
+      function selectSystemOnMap(id) {
+        state.selectedSystemId = id;
+        renderMapNodes();
+        renderInspector();
+      }
+
+      // Age Switcher
+      document.getElementById("age-segmented").querySelectorAll(".age-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.selectedAge = btn.dataset.age;
+          document.querySelectorAll(".age-btn").forEach(b => {
+            const act = b === btn;
+            b.classList.toggle("active", act);
+            b.setAttribute("aria-selected", act ? "true" : "false");
+          });
+          renderMapNodes();
+          renderInspector();
+        });
+      });
+
+      // Detail Modal
+      const detailModal = document.getElementById("detail-modal");
+      function openDetailModal(id) {
+        const s = SYSTEMS.find(x => x.id === id);
+        if (!s) return;
+        detailModal.style.setProperty("--modal-accent", s.color);
+
+        document.getElementById("modal-title-wrap").innerHTML = `
+          <div class="card-icon" style="background:${s.soft};color:${s.color};width:40px;height:40px;">${s.icon}</div>
+          <div>
+            <h3 class="card-title" id="modal-title" style="margin:0;font-size:1.18rem;font-weight:800;">${s.title}</h3>
+          </div>
+        `;
+
+        document.getElementById("modal-body").innerHTML = `
+          <div class="detail-block">
+            <h4>Возрастные нормы и главные цифры</h4>
+            <ul>${s.norms.map(n => `<li>${n}</li>`).join("")}</ul>
+          </div>
+          <div class="detail-block">
+            <h4>Как это работает (простое объяснение)</h4>
+            <ul>${s.howItWorks.map(h => `<li>${h}</li>`).join("")}</ul>
+          </div>
+          <div class="detail-block alert-block">
+            <h4>На что обратить внимание фельдшеру</h4>
+            <ul>${s.paramedic.map(p => `<li>${p}</li>`).join("")}</ul>
+          </div>
+        `;
+
+        document.getElementById("modal-footer").innerHTML = `
+          <button type="button" class="btn-secondary" id="modal-cancel-btn">Закрыть</button>
+          <button type="button" class="btn-primary-accent" style="--ins-color:${s.color};flex:0 1 auto;" id="modal-show-map-btn">Показать на силуэте →</button>
+        `;
+
+        document.getElementById("modal-cancel-btn").addEventListener("click", () => closeModal(detailModal));
+        document.getElementById("modal-show-map-btn").addEventListener("click", () => {
+          closeModal(detailModal);
+          selectSystemOnMap(s.id);
+          setViewMode("map");
+          setTimeout(() => {
+            document.getElementById("map-section-wrap").scrollIntoView({ behavior: "smooth", block: "start" });
+          }, 80);
+        });
+
+        openModal(detailModal);
+      }
+
+      // Info Modal (Sources & Authors)
+      const infoModal = document.getElementById("info-modal");
+      document.getElementById("btn-sources").addEventListener("click", () => {
+        document.getElementById("info-modal-title").textContent = "Учебные и клинические источники";
+        document.getElementById("info-modal-body").innerHTML = `
+          <div class="detail-block">
+            <h4>Официальные руководства и организации</h4>
+            <ul>
+              <li><strong>Всемирная организация здравоохранения (ВОЗ)</strong> — стандарты физического развития и здоровья подростков (<a href="https://www.who.int/" target="_blank" rel="noopener noreferrer">who.int</a>).</li>
+              <li><strong>Союз педиатров России</strong> — клинические рекомендации по педиатрии и оценке физического развития детей и подростков (<a href="https://www.pediatr-russia.ru/" target="_blank" rel="noopener noreferrer">pediatr-russia.ru</a>).</li>
+              <li><strong>Справочник MSD</strong> — раздел «Физический рост и половое созревание подростков» (<a href="https://www.msdmanuals.com/" target="_blank" rel="noopener noreferrer">msdmanuals.com</a>).</li>
+            </ul>
+          </div>
+          <div class="detail-block">
+            <h4>Базовые учебники для медицинских колледжей</h4>
+            <ul>
+              <li><strong>Сапин М. Р., Брыксина З. Г.</strong> Анатомия и физиология детей и подростков — учебник для средних медицинских учебных заведений.</li>
+              <li><strong>Соколова Н. Г., Тульчинская В. Д.</strong> Педиатрия с детскими инфекциями — учебник для медицинских колледжей (специальности «Лечебное дело», «Сестринское дело»).</li>
+            </ul>
+          </div>
+        `;
+        openModal(infoModal);
+      });
+
+      document.getElementById("btn-authors").addEventListener("click", () => {
+        document.getElementById("info-modal-title").textContent = "Об авторах и учебном пособии";
+        document.getElementById("info-modal-body").innerHTML = `
+          <div class="detail-block">
+            <h4>Сведения об издании</h4>
+            <p>Интерактивный справочник разработан для студентов 3 курса медицинского колледжа (специальность 31.02.01 «Лечебное дело», квалификация — фельдшер).</p>
+          </div>
+          <div class="detail-block">
+            <h4>Авторы</h4>
+            <ul>
+              <li><strong>Учебное заведение:</strong> Урюпинский филиал ГАПОУ "Волгоградский медицинский колледж"</li>
+              <li>Скребцов Николай Сергеевич</li>
+              <li>Салфетников Артем Викторович</li>
+            </ul>
+          </div>
+        `;
+        openModal(infoModal);
+      });
+
+      function openModal(el) {
+        el.classList.add("open");
+        el.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal(el) {
+        el.classList.remove("open");
+        el.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+
+      document.getElementById("modal-close").addEventListener("click", () => closeModal(detailModal));
+      document.getElementById("info-modal-close").addEventListener("click", () => closeModal(infoModal));
+      [detailModal, infoModal].forEach(m => {
+        m.addEventListener("click", (e) => {
+          if (e.target === m) closeModal(m);
+        });
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          if (detailModal.classList.contains("open")) closeModal(detailModal);
+          if (infoModal.classList.contains("open")) closeModal(infoModal);
+        }
+      });
+
+      // Theme Toggle
+      document.getElementById("btn-theme").addEventListener("click", () => {
+        applyTheme(state.theme === "dark" ? "light" : "dark");
+      });
+
+      // Responsive SVG viewBox for mobile
+      const atlasSvgEl = document.querySelector(".atlas-svg");
+      const mobileMq = window.matchMedia("(max-width: 639px)");
+      function syncSvgViewBox() {
+        if (!atlasSvgEl) return;
+        atlasSvgEl.setAttribute("viewBox", mobileMq.matches ? "128 14 215 408" : "0 0 540 430");
+      }
+      syncSvgViewBox();
+      if (mobileMq.addEventListener) {
+        mobileMq.addEventListener("change", syncSvgViewBox);
+      } else if (mobileMq.addListener) {
+        mobileMq.addListener(syncSvgViewBox);
+      }
+
+      // Init
+      applyTheme(loadTheme());
+      setViewMode("map");
+      renderChips();
+      renderCards();
+      renderMapNodes();
+      renderInspector();
+    })();
+  </script>
+</body>
+</html>
